@@ -22,7 +22,7 @@ navigation:                     # accepts {file, title, url, icon, sidebaricon}
   - {file: "README.md", sidebaricon: address-card}
 
 external:                       # accepts {file, title, url, icon, sidebaricon}
-  - {title: Mail, icon: envelope, url: "muhammad.pirzada@postgrad.manchester.ac.uk"}
+  - {title: Mail, icon: envelope, url: "mailto:muhammad.pirzada@postgrad.manchester.ac.uk"}
   - {title: Github, icon: github, url: "https://github.com/adilanwar2399"}
   # - {title: Subscribe, icon: rss, url: "/feed.xml"}
 
