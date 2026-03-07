@@ -12,12 +12,12 @@ I am a Postgraduate Doctoral Researcher at the University of Manchester. Alongsi
 
 ## My Topics of Interest
 
-⇒ Prompt Engineering Techniques
-⇒ Invariant Synthesis Techniques
-⇒ Bounded Model Checking Theory
-⇒ Software Verification Theory
-⇒ SMT Solvers Theory
-⇒ Large Langiage Models
+- Prompt Engineering Techniques
+- Invariant Synthesis Techniques
+- Bounded Model Checking Theory
+- Software Verification Theory
+- SMT Solvers Theory
+- Large Langiage Models
 
 ## Tools I use
 
