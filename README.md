@@ -26,7 +26,4 @@ I am a Postgraduate Doctoral Researcher at the University of Manchester. Alongsi
 - Vampire
 - SMT Solvers (e.g. z3, boolector etc)
 
-## License
-
-[public domain](http://unlicense.org/)
 
