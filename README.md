@@ -21,10 +21,10 @@ I am a Postgraduate Doctoral Researcher at the University of Manchester. Alongsi
 
 ## Tools I use
 
-⇒ ESBMC
-⇒ ESBMC-ibmc
-⇒ Vampire
-⇒ SMT Solvers (e.g. z3, boolector etc)
+- ESBMC
+- ESBMC-ibmc
+- Vampire
+- SMT Solvers (e.g. z3, boolector etc)
 
 ## License
 
