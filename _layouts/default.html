@@ -18,6 +18,11 @@
   <div>{{ site.description }}</div>
   {% include menu.html menu=site.footer %}
 </footer>
-{%- endif -%}
+{%- endif %}
+
+<footer class="credit">
+  <div>&copy; {{ site.time | date: "%Y" }} {{ site.author | escape }}</div>
+  {% include credit.html %}
+</footer>
 
 </html>

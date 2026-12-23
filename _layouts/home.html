@@ -1,0 +1,34 @@
+---
+layout: default
+---
+{%- assign photo = site.static_files | where: "path", site.profile.photo | first -%}
+{%- assign cv = site.static_files | where: "path", site.profile.cv | first -%}
+{%- assign names = site.author | split: " " -%}
+<article class="home">
+  <header class="hero">
+    {%- if photo %}
+    <img class="avatar" src="{{ photo.path | relative_url }}" alt="Photo of {{ site.author | escape }}" width="240" height="240">
+    {%- else %}
+    <div class="avatar initials" aria-hidden="true"><span>{{ names.first | slice: 0 }}{{ names.last | slice: 0 }}</span></div>
+    {%- endif %}
+    <div class="hero-text">
+      <h1>{{ site.title | escape }}</h1>
+      <p class="role">{{ site.profile.role }}<br>{{ site.profile.affiliation }}</p>
+      <p class="place"><svg aria-hidden="true" width="1em" height="1em"><use xlink:href="{{ "/assets/fontawesome/icons.svg" | relative_url }}#map-marker-alt"></use></svg> {{ site.profile.location }}</p>
+      <nav class="links">
+        {%- for item in site.external -%}
+        {%- unless item.url and item.url != "" -%}{%- continue -%}{%- endunless -%}
+        {%- if item.url contains "javascript:" -%}{%- continue -%}{%- endif %}
+        <a href="{{ item.url | relative_url }}" title="{{ item.title }}" aria-label="{{ item.title }}"><svg aria-hidden="true" width="1em" height="1em"><use xlink:href="{{ "/assets/fontawesome/icons.svg" | relative_url }}#{{ item.icon }}"></use></svg></a>
+        {%- endfor %}
+      </nav>
+      <p class="actions">
+        {%- if cv %}
+        <span class="button"><a href="{{ cv.path | relative_url }}" download>Download CV</a></span>
+        {%- endif %}
+        <span class="button ghost"><a href="{{ "/publications/" | relative_url }}">Publications</a></span>
+      </p>
+    </div>
+  </header>
+  {{ content }}
+</article>

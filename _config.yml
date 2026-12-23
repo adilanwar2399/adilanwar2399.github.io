@@ -13,25 +13,42 @@ show_frame: false               # display a grey frame on large screens
 show_sidebar: true              # show a sidebar instead of the usual header
 show_minimal: false             # remove all clutter
 
+# About page
+
+profile:
+  photo: /assets/images/profile.jpg   # add this file and your photo appears on the About page
+  cv: /assets/files/cv.pdf            # add this file and a "Download CV" button appears
+  role: "Postgraduate Doctoral Researcher"
+  affiliation: "Department of Computer Science, University of Manchester"
+  location: "Manchester, UK"
+  paper_name: "Muhammad A. A. Pirzada"   # shown in bold in publication author lists
+
 # Menu                          # for available icons see https://fontawesome.com/v5/icons/
 
 navigation:                     # accepts {file, title, url, icon, sidebaricon}
   - {file: "index.md", title: About, sidebaricon: address-card}
   - {file: "publications.md", title: Publications, sidebaricon: file-alt}
+  - {file: "projects.md", title: Projects, sidebaricon: code}
   - {file: "blog.html", title: Blog, sidebaricon: pen-nib}
 
 external:                       # accepts {file, title, url, icon, sidebaricon}
+  # A link with an empty url ("") stays hidden. Paste your link between the quotes to show it.
   - {title: Email, icon: envelope, url: "mailto:muhammad.pirzada@postgrad.manchester.ac.uk"}
   - {title: GitHub, icon: github, url: "https://github.com/adilanwar2399"}
-  # Remove the "# " at the start of a line and paste your link to show it:
-  # - {title: Google Scholar, icon: graduation-cap, url: "PASTE-GOOGLE-SCHOLAR-LINK"}
-  # - {title: ORCID, icon: orcid, url: "PASTE-ORCID-LINK"}
-  # - {title: University profile, icon: university, url: "PASTE-UNIVERSITY-PROFILE-LINK"}
-  # - {title: Subscribe, icon: rss, url: "/feed.xml"}
+  - {title: Google Scholar, icon: graduation-cap, url: ""}
+  - {title: ORCID, icon: orcid, url: ""}
+  - {title: University profile, icon: university, url: ""}
+  - {title: Subscribe, icon: rss, url: ""}   # put "/feed.xml" here once you have blog posts
+  - {title: Light/dark mode, icon: adjust, url: "javascript:toggle()"}
 
 comments:
 #  disqus_shortname: ""         # see https://disqus.com
 #  isso_domain: ""              # see https://isso-comments.de
+
+defaults:
+  - scope: {path: ""}
+    values:
+      image: /assets/images/og-image.png   # link-preview image for LinkedIn, Slack, X
 
 plugins:
   - jekyll-feed

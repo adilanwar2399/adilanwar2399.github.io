@@ -3,6 +3,7 @@
 {%- for item in include.menu -%}
   {%- assign node = site.pages | where: "name", item.file | first -%}
   {%- assign url = item.url | default: node.url -%}
+  {%- unless url -%}{%- continue -%}{%- endunless -%}
   {%- assign title = item.title | default: node.title -%}
   <a href="{{ url | relative_url }}">
     {%- if item.icon -%}

@@ -1,37 +1,56 @@
 ---
 title: "Muhammad Pirzada"
-layout: page
+layout: home
 redirect_from: /about/
+bibtex: true
 ---
 
 I'm a Postgraduate Doctoral Researcher in Computer Science at the University of Manchester, and a software engineer specialising in computer security.
 
-My research combines **automated reasoning** with **large language models** to verify software. In my current work, an LLM proposes loop invariants, a first-order theorem prover checks that they are correct, and a bounded model checker then verifies the program without unrolling its loops.
+My research combines **automated reasoning** with **large language models** to verify software. I build tools that let a bounded model checker verify programs with unbounded loops, and I'm an active contributor to the [ESBMC]({{ "/projects/" | relative_url }}) model checker.
+
+## Research at a glance
+
+{% include pipeline.html %}
 
 ## Research interests
 
-- Software security and verification
-- Formal methods and automated reasoning
-- Bounded model checking
-- Invariant synthesis and generation
-- SMT solving
-- Large language models and prompt engineering for verification
+<ul class="chips">
+  <li>Software security and verification</li>
+  <li>Formal methods</li>
+  <li>Automated reasoning</li>
+  <li>Bounded model checking</li>
+  <li>Invariant synthesis</li>
+  <li>SMT solving</li>
+  <li>LLMs for verification</li>
+  <li>Prompt engineering</li>
+</ul>
 
-## Current work
+## News
 
-**[ESBMC ibmc](https://github.com/adilanwar2399/ESBMC-ibmc)**: invariant-based bounded model checking, built on the ESBMC verifier. It was presented at ASE '24; see [Publications]({{ "/publications/" | relative_url }}).
+{% include news.html %}
 
-## Tools I work with
+## Featured publication
 
-ESBMC, ESBMC ibmc, the Vampire theorem prover, and SMT solvers such as Z3 and Boolector.
+{% assign featured = site.data.publications | where: "featured", true | first | default: site.data.publications.first %}
+{% include publication.html pub=featured compact=true %}
 
-## Programming languages
+<p class="more"><a href="{{ "/publications/" | relative_url }}">All publications →</a></p>
 
-Python, Java, C and C++.
+## Toolbox
+
+<ul class="chips">
+  <li>ESBMC</li>
+  <li>ESBMC ibmc</li>
+  <li>Vampire</li>
+  <li>Z3</li>
+  <li>Boolector</li>
+  <li>Python</li>
+  <li>Java</li>
+  <li>C</li>
+  <li>C++</li>
+</ul>
 
 ## Contact
 
-I'm happy to talk about bounded model checking, invariant generation, prompt engineering, and LLMs for software verification.
-
-- Email: [muhammad.pirzada@postgrad.manchester.ac.uk](mailto:muhammad.pirzada@postgrad.manchester.ac.uk)
-- GitHub: [adilanwar2399](https://github.com/adilanwar2399)
+I'm happy to talk about bounded model checking, invariant generation, prompt engineering, and LLMs for software verification. The best way to reach me is by [email](mailto:muhammad.pirzada@postgrad.manchester.ac.uk).

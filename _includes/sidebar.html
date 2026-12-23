@@ -10,6 +10,7 @@
   {%- for item in site[key] -%}
     {%- assign node = site.pages | where: "name", item.file | first -%}
     {%- assign url = item.url | default: node.url -%}
+    {%- unless url -%}{%- continue -%}{%- endunless -%}
     {%- assign title = item.title | default: node.title -%}
     {%- assign icon = item.icon | default: item.sidebaricon -%}
     <a href="{{ url | relative_url }}" class="{% if url == page.url %}selected{% endif %}">
@@ -19,5 +20,8 @@
   {%- endfor -%}
   {%- endfor -%}
   </nav>
-  <footer>&copy; {{ site.time | date: "%Y" }} {{ site.author | escape }}</footer>
+  <footer>
+    <div>&copy; {{ site.time | date: "%Y" }} {{ site.author | escape }}</div>
+    {% include credit.html %}
+  </footer>
 </aside>

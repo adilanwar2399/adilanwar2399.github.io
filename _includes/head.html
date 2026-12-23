@@ -2,6 +2,10 @@
 <meta charset="{{ site.encoding }}">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
+<script src="{{ "/assets/js/toggle-color.js" | relative_url }}"></script>
+{%- if page.bibtex %}
+<script defer src="{{ "/assets/js/copy-bibtex.js" | relative_url }}"></script>
+{%- endif %}
 <meta name="generator" content="Jekyll v{{ jekyll.version }}">
 {%- if site.plugins contains "jekyll-seo-tag" %}
 {% seo title=false %}

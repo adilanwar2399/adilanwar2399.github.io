@@ -1,0 +1,26 @@
+{%- assign pub = include.pub -%}
+{%- assign me = site.profile.paper_name -%}
+{%- capture me_bold %}<strong>{{ me }}</strong>{% endcapture -%}
+<div class="card publication">
+  <p class="pub-head"><span class="tag">{{ pub.venue }}</span> <strong class="pub-title">{{ pub.title }}</strong></p>
+  <p class="pub-authors">{{ pub.authors | replace: me, me_bold }}</p>
+  <p class="pub-meta"><em>{{ pub.venue_full }}</em>, pages {{ pub.pages }}, {{ pub.location }}, {{ pub.year }}.</p>
+  <p class="pub-summary">{{ pub.summary }}</p>
+  <p class="card-links">
+    {%- if pub.doi %}
+    <span class="button"><a href="https://doi.org/{{ pub.doi }}">Paper</a></span>
+    {%- endif %}
+    {%- if pub.code %}
+    <span class="button ghost"><a href="{{ pub.code }}">Code</a></span>
+    {%- endif %}
+  </p>
+  {%- unless include.compact %}
+  {%- if pub.bibtex %}
+  <details>
+    <summary>BibTeX</summary>
+    <button type="button" class="copy" data-copy="bib-{{ pub.id }}">Copy BibTeX</button>
+    <pre id="bib-{{ pub.id }}"><code>{{ pub.bibtex | escape }}</code></pre>
+  </details>
+  {%- endif %}
+  {%- endunless %}
+</div>

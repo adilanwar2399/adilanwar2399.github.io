@@ -1,0 +1,3 @@
+# Newest first. The text supports Markdown (*italic*, **bold**, [links](https://...)).
+- date: "Oct 2024"
+  text: "Our paper *LLM-Generated Invariants for Bounded Model Checking Without Loop Unrolling* appeared at **ASE '24** in Sacramento, CA."

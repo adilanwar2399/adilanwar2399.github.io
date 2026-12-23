@@ -1,0 +1,7 @@
+<ol class="pipeline">
+  <li><strong>Program with loops</strong>C code whose loops may be unbounded</li>
+  <li><strong>LLM proposes invariants</strong>A language model suggests candidate loop invariants</li>
+  <li><strong>Vampire checks them</strong>A first-order theorem prover confirms they are correct</li>
+  <li><strong>ESBMC verifies</strong>Loops are replaced by their invariants, then the program is model checked</li>
+</ol>
+<p class="caption">This is the approach behind <a href="https://github.com/adilanwar2399/ESBMC-ibmc">ESBMC ibmc</a>: sound verification of programs with unbounded loops, without unrolling them.</p>

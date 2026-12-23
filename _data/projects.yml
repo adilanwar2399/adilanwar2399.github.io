@@ -1,0 +1,23 @@
+# Projects shown on the Projects page, in this order.
+- name: "ESBMC ibmc"
+  role: "Author"
+  description: >-
+    Invariant-based model checking for ESBMC. Each loop is replaced by LLM-generated invariants
+    that the Vampire theorem prover checks, so programs with unbounded loops can be verified
+    soundly without loop unrolling.
+  tags: [C, Bounded model checking, LLMs, Vampire]
+  links:
+    - {title: Code, url: "https://github.com/adilanwar2399/ESBMC-ibmc"}
+    - {title: Paper, url: "https://doi.org/10.1145/3691620.3695512"}
+
+- name: "ESBMC"
+  role: "Contributor"
+  description: >-
+    The efficient SMT-based bounded model checker for C, C++, Python and more. I've made over
+    100 merged pull requests since 2023, mainly to its Python frontend, plus symbolic execution,
+    contracts and documentation.
+  tags: [C++, Python, SMT, Model checking]
+  links:
+    - {title: Code, url: "https://github.com/esbmc/esbmc"}
+    - {title: Website, url: "https://esbmc.org"}
+    - {title: My pull requests, url: "https://github.com/esbmc/esbmc/pulls?q=is%3Apr+author%3Aadilanwar2399"}
