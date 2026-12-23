@@ -9,8 +9,8 @@
   {% for key in keys %}
   {%- for item in site[key] -%}
     {%- assign node = site.pages | where: "name", item.file | first -%}
-    {%- assign url = item.url | default: node.url -%}
-    {%- unless url -%}{%- continue -%}{%- endunless -%}
+    {%- if item.file -%}{%- assign url = item.url | default: node.url -%}{%- else -%}{%- assign url = item.url -%}{%- endif -%}
+    {%- if url == nil or url == "" -%}{%- continue -%}{%- endif -%}
     {%- assign title = item.title | default: node.title -%}
     {%- assign icon = item.icon | default: item.sidebaricon -%}
     <a href="{{ url | relative_url }}" class="{% if url == page.url %}selected{% endif %}">
