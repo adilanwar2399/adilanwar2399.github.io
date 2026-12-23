@@ -1,29 +1,28 @@
+# adilanwar2399.github.io
+
+Source for the personal academic website of Muhammad Pirzada, a PhD researcher in software verification at the University of Manchester.
+
+**Live site:** https://adilanwar2399.github.io
+
+## Pages
+
+- `index.md`: About (home page)
+- `publications.md`: Publications
+- `blog.html`: Blog, which lists everything in `_posts/`
+
+## Writing a blog post
+
+Add a file named `_posts/YYYY-MM-DD-title.md` that starts with:
+
+```yaml
 ---
-title: "About Me"
-permalink: "/about/"
-layout: page
+title: "Post title"
+layout: post
 ---
+```
 
-## Who Am I?
+Leave three blank lines after the first paragraph to mark where the excerpt on the Blog page ends. Once the first post is up, uncomment the "Subscribe" line in `_config.yml`.
 
-Hi, my name is Adil and welcome to my blog. Here you will find my contributions, research materials of my interest and my ventures and endeavours in the realms of tech. 
+## Credits
 
-I am a Postgraduate Doctoral Researcher at the University of Manchester. Alongside this I am an avid software engineer with a specialisation in computer security. I am proficient in many programming languages like: Python, Java, C and C++. My research areas involve: Software Security and Verification, Formal Methods (Automated Reasoning) and Artificial Intelligence (LLMs).
-
-## My Topics of Interest
-
-- Prompt Engineering Techniques
-- Invariant Synthesis Techniques
-- Bounded Model Checking Theory
-- Software Verification Theory
-- SMT Solvers Theory
-- Large Langiage Models
-
-## Tools I use
-
-- ESBMC
-- ESBMC-ibmc
-- Vampire
-- SMT Solvers (e.g. z3, boolector etc)
-
-
+Built with [Jekyll](https://jekyllrb.com) on GitHub Pages, using the [Contrast](https://github.com/niklasbuschmann/contrast) theme by Niklas Buschmann (public domain, see `UNLICENSE.txt`).

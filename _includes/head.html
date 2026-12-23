@@ -4,7 +4,12 @@
 <meta name="color-scheme" content="light dark">
 <meta name="author" content="{{ page.author | default: site.author | escape }}">
 <meta name="generator" content="Jekyll v{{ jekyll.version }}">
+{%- if site.plugins contains "jekyll-seo-tag" %}
+{% seo title=false %}
+{%- else %}
 <link rel="canonical" href="{{ page.url | absolute_url }}">
+{%- endif %}
+<link rel="icon" href="{{ "/assets/images/favicon.svg" | relative_url }}" type="image/svg+xml">
 {%- if site.show_minimal -%}
 <link rel="stylesheet" href="{{ "/assets/css/minimal.css" | relative_url }}">
 {%- elsif site.show_frame -%}
