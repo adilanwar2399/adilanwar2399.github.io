@@ -35,9 +35,9 @@ external:                       # accepts {file, title, url, icon, sidebaricon}
   # A link with an empty url ("") stays hidden. Paste your link between the quotes to show it.
   - {title: Email, icon: envelope, url: "mailto:muhammad.pirzada@postgrad.manchester.ac.uk"}
   - {title: GitHub, icon: github, url: "https://github.com/adilanwar2399"}
-  - {title: Google Scholar, icon: graduation-cap, url: ""}
-  - {title: ORCID, icon: orcid, url: ""}
-  - {title: University profile, icon: university, url: ""}
+  - {title: Google Scholar, icon: graduation-cap, url: "https://scholar.google.com/citations?user=0WNGr_cAAAAJ&hl=en"}
+  - {title: ORCID, icon: orcid, url: "https://orcid.org/0009-0005-2440-7547"}
+  - {title: University profile, icon: university, url: "https://research.manchester.ac.uk/en/persons/pirzada-m-a-a-pirzada/"}
   - {title: Subscribe, icon: rss, url: ""}   # put "/feed.xml" here once you have blog posts
   - {title: Light/dark mode, icon: adjust, url: "javascript:toggle()"}
 
