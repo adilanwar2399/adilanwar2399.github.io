@@ -45,7 +45,7 @@ comments:
 #  disqus_shortname: ""         # see https://disqus.com
 #  isso_domain: ""              # see https://isso-comments.de
 
-extra_icons: [map-marker-alt]   # icons used in page content (menu icons are added automatically)
+extra_icons: [map-marker-alt, trophy]   # icons used in page content (menu icons are added automatically)
 
 defaults:
   - scope: {path: ""}

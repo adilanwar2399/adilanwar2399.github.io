@@ -1,3 +1,3 @@
 # Newest first. The text supports Markdown (*italic*, **bold**, [links](https://...)).
 - date: "Oct 2024"
-  text: "Our paper *LLM-Generated Invariants for Bounded Model Checking Without Loop Unrolling* appeared at **ASE '24** in Sacramento, CA."
+  text: "Our paper *LLM-Generated Invariants for Bounded Model Checking Without Loop Unrolling* received an [ACM SIGSOFT Distinguished Paper Award](https://conf.researchr.org/details/ase-2024/ase-2024-research/112/LLM-Generated-Invariants-for-Bounded-Model-Checking-Without-Loop-Unrolling) at **ASE '24** in Sacramento, CA."

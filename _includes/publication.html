@@ -1,7 +1,14 @@
 {%- assign pub = include.pub -%}
 {%- assign me = site.profile.paper_name -%}
 {%- capture me_bold %}<strong>{{ me }}</strong>{% endcapture -%}
-<div class="card publication">
+<div class="card publication{% if pub.award %} awarded{% endif %}">
+  {%- if pub.award %}
+  <p class="award">
+    {%- if pub.award_url %}<a href="{{ pub.award_url }}">{% endif -%}
+    <svg aria-hidden="true" width="1em" height="1em"><use xlink:href="{{ "/assets/fontawesome/icons.svg" | relative_url }}#trophy"></use></svg> {{ pub.award }}
+    {%- if pub.award_url %}</a>{% endif -%}
+  </p>
+  {%- endif %}
   <p class="pub-head"><span class="tag">{{ pub.venue }}</span> <strong class="pub-title">{{ pub.title }}</strong></p>
   <p class="pub-authors">{{ pub.authors | replace: me, me_bold }}</p>
   <p class="pub-meta"><em>{{ pub.venue_full }}</em>, pages {{ pub.pages }}, {{ pub.location }}, {{ pub.year }}.</p>

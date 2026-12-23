@@ -9,6 +9,8 @@
   location: "Sacramento, CA, USA"
   doi: "10.1145/3691620.3695512"
   code: "https://github.com/adilanwar2399/ESBMC-ibmc"
+  award: "ACM SIGSOFT Distinguished Paper Award"
+  award_url: "https://conf.researchr.org/details/ase-2024/ase-2024-research/112/LLM-Generated-Invariants-for-Bounded-Model-Checking-Without-Loop-Unrolling"
   featured: true
   summary: >-
     Instead of unrolling loops, ESBMC ibmc replaces each loop in the control flow graph with a node

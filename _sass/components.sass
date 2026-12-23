@@ -231,6 +231,36 @@
 .pub-title
   font-size: 1.05em
 
+// Award badge on a publication card
+
+.publication.awarded
+  border-left: 4px solid #e0a800
+
+.publication .award
+  display: inline-flex
+  align-items: center
+  gap: .45em
+  margin: 0 0 .75em
+  padding: .3em .9em
+  border: 1px solid light-dark(#e9c46a, #8a6d1f)
+  border-radius: 999px
+  background: light-dark(#fff6db, #3a3016)
+  color: light-dark(#7a5300, #ffd978)
+  font-size: .85em
+  font-weight: bold
+  a
+    display: inline-flex
+    align-items: center
+    gap: .45em
+    color: inherit
+    text-decoration: none
+    &:hover
+      text-decoration: underline
+  svg
+    width: 1.1em
+    height: 1.1em
+    color: #e0a800
+
 .pub-meta, .pub-summary
   font-size: .92em
 
