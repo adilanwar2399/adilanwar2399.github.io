@@ -1,5 +1,5 @@
 ---
-title: "About"
+title: "Muhammad Pirzada"
 layout: page
 redirect_from: /about/
 ---

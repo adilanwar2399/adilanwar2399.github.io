@@ -1,12 +1,12 @@
-<title>{% if page.title %}{{ page.title | escape }} | {% endif %}{{ site.title | escape }}</title>
+<title>{% if page.title and page.title != site.title %}{{ page.title | escape }} | {% endif %}{{ site.title | escape }}</title>
 <meta charset="{{ site.encoding }}">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<meta name="author" content="{{ page.author | default: site.author | escape }}">
 <meta name="generator" content="Jekyll v{{ jekyll.version }}">
 {%- if site.plugins contains "jekyll-seo-tag" %}
 {% seo title=false %}
 {%- else %}
+<meta name="author" content="{{ page.author | default: site.author | escape }}">
 <link rel="canonical" href="{{ page.url | absolute_url }}">
 {%- endif %}
 <link rel="icon" href="{{ "/assets/images/favicon.svg" | relative_url }}" type="image/svg+xml">

@@ -45,3 +45,5 @@ exclude:
   - Gemfile.lock
   - UNLICENSE.txt
   - vendor
+  - assets/fontawesome/README.md
+  - assets/katex/README.md
