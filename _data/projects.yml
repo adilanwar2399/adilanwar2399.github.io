@@ -13,11 +13,11 @@
 - name: "ESBMC"
   role: "Contributor"
   description: >-
-    The efficient SMT-based bounded model checker for C, C++, Python and more. I've made over
-    100 merged pull requests since 2023, mainly to its Python frontend, plus symbolic execution,
-    contracts and documentation.
-  tags: [C++, Python, SMT, Model checking]
+    The efficient SMT-based bounded model checker for C, C++, Python and more. I've made 200+
+    merged pull requests since 2025, mainly to its Python frontend, plus loop invariants,
+    k-induction and function contracts, symbolic execution and SMT solving, and documentation.
+  tags: [Python frontend, Loop invariants, k-induction, Contracts, Symbolic execution, SMT, Docs]
   links:
     - {title: Code, url: "https://github.com/esbmc/esbmc"}
     - {title: Website, url: "https://esbmc.org"}
-    - {title: My pull requests, url: "https://github.com/esbmc/esbmc/pulls?q=is%3Apr+author%3Aadilanwar2399"}
+    - {title: My pull requests, url: "https://github.com/esbmc/esbmc/pulls?q=is%3Apr+is%3Amerged+author%3Aadilanwar2399"}
